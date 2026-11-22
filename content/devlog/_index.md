@@ -8,6 +8,7 @@ insert_anchor_links = "heading"
 comment = true
 +++
 
+
 ## 2026-10-18
 
 TIL about [spuder/10-Inch-Rack-OpenSCAD](https://github.com/spuder/10-Inch-Rack-OpenSCAD), awesome tool for generating 10" rack mounts!
@@ -30,6 +31,8 @@ Goodbye Amsterdam 🌷!
 Gave a talk at [TalosCon 2026](https://www.taloscon.com/) about _Talos Containers_. It's a feature set I've designed and have been developing since August.
 
 The recordings should become available on YouTube in ~2 weeks. Until then, check out the [API docs](https://docs.siderolabs.com/talos/v1.15/reference/configuration/container/containerconfig#containerconfig)!
+
+Update: [Here's the talk](https://www.youtube.com/watch?v=IgZC92uJwuY)
 
 ---
 
