@@ -8,6 +8,23 @@ insert_anchor_links = "heading"
 comment = true
 +++
 
+## 2026-11-22
+
+TIL you can perform a TCP healthcheck with just `bash`. Use it only as an in-container check though (unshared network namespace), due to risks of TCP redirection.
+
+```sh
+$ bash -c 'exec 3<>/dev/tcp/127.0.0.1/8000'
+$ echo $?
+0
+$ bash -c 'exec 3<>/dev/tcp/127.0.0.1/8001'
+bash: connect: Connection refused
+bash: line 1: /dev/tcp/127.0.0.1/8001: Connection refused
+$ echo $?
+1
+```
+
+---
+
 ## 2026-10-18
 
 TIL about [spuder/10-Inch-Rack-OpenSCAD](https://github.com/spuder/10-Inch-Rack-OpenSCAD), awesome tool for generating 10" rack mounts!
