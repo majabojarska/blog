@@ -18,7 +18,7 @@ make serve
 
 - Posts
   - k3s graceful shutdown
-    - A NixOS-specialized case of this [Oranki net post](https://oranki.net/posts/2025-01-09-graceful-k3s-shutdown/)
+    - A NixOS-specialized case of this [Oranki net post](https://oranki.net/writing/2025-01-09-graceful-k3s-shutdown/)
   - kube backups
   - Preprocessing ING CSV for actual
 - Meta

@@ -1,13 +1,12 @@
 +++
-title= "Devlog"
+title= "Microblog"
 sort_by = "date"
-template = "devlog.html"
+template = "microblog.html"
 insert_anchor_links = "heading"
 
 [extra]
 comment = true
 +++
-
 
 ## 2026-10-18
 
@@ -17,7 +16,7 @@ TIL about [spuder/10-Inch-Rack-OpenSCAD](https://github.com/spuder/10-Inch-Rack-
 
 ## 2026-10-16
 
-{{ image(src="img/devlog/2026-10-16-flight.webp")}}
+{{ image(src="img/micro/2026-10-16-flight.webp")}}
 
 Goodbye Amsterdam 🌷!
 
@@ -25,8 +24,8 @@ Goodbye Amsterdam 🌷!
 
 ## 2026-10-15
 
-{{ image(src="img/devlog/2026-10-15-talk-closeup.webp")}}
-{{ image(src="img/devlog/2026-10-15-talk.webp")}}
+{{ image(src="img/micro/2026-10-15-talk-closeup.webp")}}
+{{ image(src="img/micro/2026-10-15-talk.webp")}}
 
 Gave a talk at [TalosCon 2026](https://www.taloscon.com/) about _Talos Containers_. It's a feature set I've designed and have been developing since August.
 
@@ -38,7 +37,7 @@ Update: [Here's the talk](https://www.youtube.com/watch?v=IgZC92uJwuY)
 
 ## 2026-10-13
 
-{{ image(src="img/devlog/2026-10-13-flight.webp")}}
+{{ image(src="img/micro/2026-10-13-flight.webp")}}
 
 Flying to TalosCon 2026 ✈️
 
@@ -46,7 +45,7 @@ Flying to TalosCon 2026 ✈️
 
 ## 2026-10-11
 
-{{ image(src="img/devlog/2026-10-11-gp-180.webp")}}
+{{ image(src="img/micro/2026-10-11-gp-180.webp")}}
 
 Peeking at the internals of the [Valeton GP-180](https://www.valeton.net/product/gp-180/). I'm trying to figure out a way to safely backup the entire EEPROM (including the bootloader), in case I brick the device through experimentation with homebrew client software.
 
@@ -58,7 +57,7 @@ This device features an [i.MX RT1046](https://www.nxp.com/part/MIMXRT1046DFQ6B) 
 
 Learned about and deployed [StemDeck](https://github.com/stemdeckapp/stemdeck) to my infra. This is a game changer for music covers, just extract stems and reassemble into a backing track.
 
-{{ image(src="img/devlog/2026-08-30-stemdeck.webp") }}
+{{ image(src="img/micro/2026-08-30-stemdeck.webp") }}
 
 ---
 
@@ -88,7 +87,7 @@ I've really wanted to load a couple NAM models, so I've resorted to creating a W
 
 Starting today, I will be reverse engineering the MIDI SysEx protocol of the GP180 unit, with the end goal of building a complete, platform-agnostic alternative to the Valeton Suite. You can follow my journey at [majabojarska/Valeton-GP180-Rev-Eng](github.com/majabojarska/Valeton-GP180-Rev-Eng).
 
-{{ image(src="img/devlog/2026-08-29-valeton-rev-eng.webp") }}
+{{ image(src="img/micro/2026-08-29-valeton-rev-eng.webp") }}
 
 Long term, I'd love to add support to the entire late-2025 lineup of Valeton multi-effects - GP-5, GP-50, GP-150, GP-180.
 
@@ -106,7 +105,7 @@ TIL that [Bluetooth Low Energy (BLE) supports MIDI](https://midi.org/midi-over-b
 
 On a different note, remember Winamp? Here's a [Winamp Skin Museum](https://skins.webamp.org/) - the previews are functional!
 
-{{ image(src="img/devlog/2026-08-19-winamp-skins-museum.webp")}}
+{{ image(src="img/micro/2026-08-19-winamp-skins-museum.webp")}}
 
 ---
 
@@ -120,7 +119,7 @@ TIL about [lazyjournal](https://github.com/Lifailon/lazyjournal), a log browsing
 
 TIL about [usbtree](https://github.com/gnomeria/usbtree), a live USB device tree TUI.
 
-{{image(src="img/devlog/2026-08-07-usbtree.webp")}}
+{{image(src="img/micro/2026-08-07-usbtree.webp")}}
 
 ---
 
@@ -172,7 +171,7 @@ TIL Immich has a [cursed knowledge blog](https://immich.app/cursed-knowledge). H
 
 TIL:
 
-- [Una project](https://unawatch.com/products/una-watch), the repairable GPS watch. It's a promising concept, but the product seems to be _very_ new, with [<1K units shipped just recently](https://www.kickstarter.com/projects/unawatch/meet-una-the-modular-gps-sports-watch/posts). At this time I have all the watches I need (one :grin:), but I'll be following this development closely.
+- [Una project](https://unawatch.com/products/una-watch), the repairable GPS watch. It's a promising concept, but the product seems to be _very_ new, with [<1K units shipped just recently](https://www.kickstarter.com/projects/unawatch/meet-una-the-modular-gps-sports-watch/writing). At this time I have all the watches I need (one :grin:), but I'll be following this development closely.
 - [Cooking For Engineers®](https://www.cookingforengineers.com/), the recipe site for analytical minds. No ads, no life stories to scroll through, clear ingredient lists and pictures.
 
 ---
@@ -187,7 +186,7 @@ Finally fronted all of my public-facing services with [Anubis](https://anubis.te
 
 TIL external display settings can be controlled via [DDC/CI](https://en.wikipedia.org/wiki/Display_Data_Channel). I use the [gddccontrol](https://github.com/ddccontrol/ddccontrol) graphical client to interface with these settings from Linux.
 
-{{ image(src="img/devlog/2026-07-21-gddccontrol.webp") }}
+{{ image(src="img/micro/2026-07-21-gddccontrol.webp") }}
 
 ---
 
@@ -195,7 +194,7 @@ TIL external display settings can be controlled via [DDC/CI](https://en.wikipedi
 
 Working with a friend on a highly-available power supply prototype, based on the HPE common slot standard. The goal is to effectively emulate a server backplane, allowing us to hot-swap any of the two PSUs at any given time. This also implies resiliency to a single supply fault.
 
-{{ image(src="img/devlog/2026-07-18-psu.webp") }}
+{{ image(src="img/micro/2026-07-18-psu.webp") }}
 
 Once we figure out proper load sharing, instead of the current A/B failover mode, we'll design a proper PCB. The goal is to have the supplies side by side in a 10" rack-mount enclosure.
 
@@ -244,7 +243,7 @@ The default retry intervals follow an exponential backoff (unless modified throu
 
 ## 2026-07-11
 
-{{ image(src="img/devlog/2026-07-11-node-exporter.webp")}}
+{{ image(src="img/micro/2026-07-11-node-exporter.webp")}}
 
 Performing major homelab maintenance:
 
@@ -256,7 +255,7 @@ Performing major homelab maintenance:
 
 ## 2026-07-10
 
-{{ image(src="img/devlog/2026-07-10-archer-c6v2.webp")}}
+{{ image(src="img/micro/2026-07-10-archer-c6v2.webp")}}
 
 Unbricked my [TP-Link Archer C6 v2](https://openwrt.org/toh/tp-link/archer_c6_v2?s[]=op&s[]=fi), after accidentally overwriting the bootloader with the system firmware. This was a fun fix! Definitely something to write about in detail, with a step-by-step guide.
 
@@ -315,7 +314,7 @@ I've recently switched to [Zed](https://zed.dev/) and I quite like it. It's snap
 
 ## 2026-06-29
 
-Learned about and applied [NixOS preSwitchChecks](@/posts/nixos-preswitchchecks.md) to some of my infra.
+Learned about and applied [NixOS preSwitchChecks](@/writing/nixos-preswitchchecks.md) to some of my infra.
 
 ---
 
@@ -350,7 +349,7 @@ It's a convenient equivalent for setting `Requires=` for the relevant `.mount` u
 
 Integrated my hypervisors into Home Assistant via the [Proxmox VE integration](https://www.home-assistant.io/integrations/proxmoxve/).
 
-{{ image(src="img/devlog/2026-06-19-hass.webp")}}
+{{ image(src="img/micro/2026-06-19-hass.webp")}}
 
 ---
 
@@ -410,7 +409,7 @@ Found out about [these structures that shrink when pulled](https://amolf.nl/news
 
 This is appropriate commentary for how some orgs started operating with the rise of vibe coding:
 
-[Approve merge requests with your eyes closed](https://blog.jse.li/posts/approval/)
+[Approve merge requests with your eyes closed](https://blog.jse.li/writing/approval/)
 
 ---
 
@@ -418,7 +417,7 @@ This is appropriate commentary for how some orgs started operating with the rise
 
 Making progress on building a 10" rack in a 19" rack.
 
-{{ image(src="img/devlog/2026-05-24-rackception.webp")}}
+{{ image(src="img/micro/2026-05-24-rackception.webp")}}
 
 ---
 
@@ -446,7 +445,7 @@ The next step is to drop Ansible from the NixOS deploy path, and possibly setup 
 
 Working on a pretty cool rack project, more to come!
 
-{{ image(src="img/devlog/2026-05-16-rack-rails.webp") }}
+{{ image(src="img/micro/2026-05-16-rack-rails.webp") }}
 
 ---
 
@@ -456,7 +455,7 @@ Printed and assembled the enclosure for the AJ-27-4L USB charger module.
 
 I'll share the design files next week.
 
-{{ image(src="img/devlog/2026-05-15-enclosure.webp") }}
+{{ image(src="img/micro/2026-05-15-enclosure.webp") }}
 
 ---
 
@@ -470,7 +469,7 @@ TIL about the [Oxide 3D explorer](https://explorer.oxide.computer/), how cool is
 
 Designed an enclosure for the AJ-27-4L USB charger module.
 
-{{ image(src="img/devlog/2026-05-13-cad.webp")}}
+{{ image(src="img/micro/2026-05-13-cad.webp")}}
 
 ---
 
@@ -478,7 +477,7 @@ Designed an enclosure for the AJ-27-4L USB charger module.
 
 Deployed [anubis](https://github.com/TecharoHQ/anubis) onto my public-facing infra. You're now likely to see the following check when opening my blog:
 
-{{ image(src="img/devlog/2026-05-10-anubis.webp")}}
+{{ image(src="img/micro/2026-05-10-anubis.webp")}}
 
 ---
 
@@ -502,7 +501,7 @@ Migrated my online services from [Linode](https://www.linode.com/) to a communit
 
 The air fryer is now completely functional 🍟!
 
-{{ image(src="img/devlog/2026-05-07-air-fryer-fixed.webp")}}
+{{ image(src="img/micro/2026-05-07-air-fryer-fixed.webp")}}
 
 ---
 
@@ -510,7 +509,7 @@ The air fryer is now completely functional 🍟!
 
 Repairing this [Mi Smart 3.5L Air Fryer](https://www.mi.com/global/product/mi-smart-air-fryer-3.5l/). It has a severe case of encoder twitchiness, but it was free and I have the skillz 🧑‍🏭. I'll post a brief guide once I figure it out.
 
-{{ image(src="img/devlog/2026-05-06-air-fryer.webp")}}
+{{ image(src="img/micro/2026-05-06-air-fryer.webp")}}
 
 ---
 
@@ -524,7 +523,7 @@ This article struck a chord with me, especially after experiencing burnout from 
 
 Did some cable management with these nifty 3D prints:
 
-{{ image(src="img/devlog/2026-05-03-cable-mgmt.webp")}}
+{{ image(src="img/micro/2026-05-03-cable-mgmt.webp")}}
 
 Here are the designs:
 
@@ -563,7 +562,7 @@ bak_mmcblk0p3
 
 TIL about the [OpenWRT firmware selector](https://firmware-selector.openwrt.org/). It's a much nicer way to navigate builds for several different devices, than through the corresponding wiki pages.
 
-{{ image(src="img/devlog/2026-04-30-openwrt-fw-selector.webp")}}
+{{ image(src="img/micro/2026-04-30-openwrt-fw-selector.webp")}}
 
 Needed to pull approx. 250GiB of data from my Linode VPS, consisting of nested directory structures on an [ext4](https://www.kernel.org/doc/html/latest/admin-guide/ext4.html) FS. I needed to retain file ownership and permissions, in order to reinstate the data on a different host later on. [rsync](https://linux.die.net/man/1/rsync) meets these criteria, but it executes a single sequential transfer, which turned out to be a bad approach to keep the network link saturated. With some prompting, I've worked out the following:
 
@@ -578,7 +577,7 @@ ssh user@remote 'cd /remote/src && find . -mindepth 1 -maxdepth 4' | \
 
 This approach helped me achieve a steady rate of ~40MiB/s (not to be confused with _Mb/s_), instead of ~3MiB/s with plain `rsync`.
 
-{{image(src="img/devlog/2026-04-30-rsync-parallel.webp")}}
+{{image(src="img/micro/2026-04-30-rsync-parallel.webp")}}
 
 ---
 
@@ -586,7 +585,7 @@ This approach helped me achieve a steady rate of ~40MiB/s (not to be confused wi
 
 Tinkering with the control and speed readouts of [4-wire PWM controlled fans](https://web.archive.org/web/20260309025446/https://www.konilabs.net/docs/standards/fan/intel_4wire_pwm_fans_specs_rev1_2.pdf).
 
-{{image(src="img/devlog/2026-04-29-4pin-fan-control.webp")}}
+{{image(src="img/micro/2026-04-29-4pin-fan-control.webp")}}
 
 ---
 
@@ -594,7 +593,7 @@ Tinkering with the control and speed readouts of [4-wire PWM controlled fans](ht
 
 Planning a completely new logic board for the Petlibro PLAF101 feeder, after the original board got zapped.
 
-{{image(src="img/devlog/2026-04-26-planning-feeder-mobo.webp")}}
+{{image(src="img/micro/2026-04-26-planning-feeder-mobo.webp")}}
 
 ---
 
@@ -611,7 +610,7 @@ TIL about:
 
 Preparing my new AP, the [Unifi U6+](https://techspecs.ui.com/unifi/wifi/u6-plus), for flashing with [OpenWRT](https://openwrt.org/toh/ubiquiti/unifi_6_plus). Gathering info about the current configuration, reading the OpenWRT flash process docs.
 
-{{ image(src="img/devlog/2026-04-22-unifi.webp")}}
+{{ image(src="img/micro/2026-04-22-unifi.webp")}}
 
 Working on a complete rework of the logic board for my (my cat's 🤔?) automatic feeder. The original one uhh, experienced a _Ceritified BRRRT Moment™_, killing the onboard ESP chip in the process. I've realized that at it's core, this device is simply:
 
@@ -623,7 +622,7 @@ Working on a complete rework of the logic board for my (my cat's 🤔?) automati
 
 It will be far easier to solder a new custom board with a single logic-level N-MOSFET, than attempt to fix the original board. Luckily, I've stocked up on [IRL540Ns](https://www.infineon.com/part/IRL540N), which will be perfect for this project.
 
-{{ image(src="img/devlog/2026-04-22-esp32c3.webp")}}
+{{ image(src="img/micro/2026-04-22-esp32c3.webp")}}
 
 The USB charger that caused/experienced the zap goes in the electrical waste bin.
 
@@ -633,7 +632,7 @@ The USB charger that caused/experienced the zap goes in the electrical waste bin
 
 Designed and printed a [replacement crank handle holder](https://www.printables.com/model/1696846-ikea-skarsta-crank-holder) for my Ikea SKARSTA desk.
 
-{{ image(src="img/devlog/2026-04-21-skarsta-crank-handle-holder.webp")}}
+{{ image(src="img/micro/2026-04-21-skarsta-crank-handle-holder.webp")}}
 
 Finished repairing the Laney TF200-II:
 
@@ -644,7 +643,7 @@ Finished repairing the Laney TF200-II:
 
 Look at this pretty vacuum tube (it's actually backlit by a red LED lol)!
 
-{{ image(src="img/devlog/2026-04-21-laney-tf200-tube.webp")}}
+{{ image(src="img/micro/2026-04-21-laney-tf200-tube.webp")}}
 
 ---
 
@@ -652,7 +651,7 @@ Look at this pretty vacuum tube (it's actually backlit by a red LED lol)!
 
 New dev machine arrived, the [Framework 13](https://frame.work/pl/en/laptop13). Assembling it 👩‍💻.
 
-{{ image(src="img/devlog/2026-04-20-framework-assembly.webp")}}
+{{ image(src="img/micro/2026-04-20-framework-assembly.webp")}}
 
 ---
 
@@ -666,7 +665,7 @@ That was it! The cat hair was imposing enough friction to prevent motor startup.
 
 Excuse the dusty modules, it is a vacuum after all.
 
-{{ image(src="img/devlog/2026-04-19-roborock-lidar.webp") }}
+{{ image(src="img/micro/2026-04-19-roborock-lidar.webp") }}
 
 ---
 
@@ -676,7 +675,7 @@ Modding this Philips Hue ambient light bar. It's equipped with a peculiar 6.5x2.
 
 I've powered the bar with a generic 24V switching PSU for LEDs, and installed it on the back of my display via [this VESA adapter](https://www.printables.com/make/3375121).
 
-{{ image(src="img/devlog/2026-04-18-philips-hue.webp") }}
+{{ image(src="img/micro/2026-04-18-philips-hue.webp") }}
 
 ---
 
@@ -684,7 +683,7 @@ I've powered the bar with a generic 24V switching PSU for LEDs, and installed it
 
 Printed [this 2x3.5 HDD Mount](https://www.printables.com/model/1320021-10-inch-rack-1u-2x-35-hdd-mount) in preparation for off-site server colocation.
 
-{{ image(src="img/devlog/2026-04-17-2xhdd-mount.webp")}}
+{{ image(src="img/micro/2026-04-17-2xhdd-mount.webp")}}
 
 ---
 
@@ -703,7 +702,7 @@ TIL that an [IPv8 draft](https://www.ietf.org/archive/id/draft-thain-ipv8-00.htm
 
 Printing this [air duct window vent](https://www.printables.com/model/1347394-air-duct-window-vent-r4) for my soldering fume extraction rig.
 
-{{ image(src="img/devlog/2026-04-15-fume-extraction-vent.webp")}}
+{{ image(src="img/micro/2026-04-15-fume-extraction-vent.webp")}}
 
 ---
 
@@ -711,13 +710,13 @@ Printing this [air duct window vent](https://www.printables.com/model/1347394-ai
 
 Finished designing the BMW replacement part.
 
-{{ image(src="img/devlog/2026-04-14-bmw-series-7-final.webp")}}
+{{ image(src="img/micro/2026-04-14-bmw-series-7-final.webp")}}
 
 This was fun! The thread is a wonky M7x1, with the outer diameter measuring at 6.7mm. It's slightly scaled down, clocking at ~95% in the radial directions, but retaining the original 1mm pitch. This could've been done to accommodate injection molding production tolerances, as well as allowing easier movement of a matching, internally threaded element.
 
 Here's a close-up comparison of the threads on a FFF mockup, printed at 0.1mm layer height, oriented with the axis of rotation parallel to the printer's Z axis — optimizing for thread profile resolution.
 
-{{ image(src="img/devlog/2026-04-14-thread-comparison.webp")}}
+{{ image(src="img/micro/2026-04-14-thread-comparison.webp")}}
 
 This design will be later printed on a [SLA](https://en.wikipedia.org/wiki/Stereolithography) printer, capable of a Z step size as small as 10µm (0.01mm), vastly reducing rasterization artifacts.
 
@@ -725,16 +724,16 @@ This design will be later printed on a [SLA](https://en.wikipedia.org/wiki/Stere
 
 ## 2026-04-13
 
-Started a [page for documenting useful CAD and 3D printing resources](@/posts/cad-design.md).
+Started a [page for documenting useful CAD and 3D printing resources](@/writing/cad-design.md).
 
 Designing a replacement for this green BMW 7-Series part.
 
-{{ image(src="img/devlog/2026-04-13-part-mesasurement.webp")}}
+{{ image(src="img/micro/2026-04-13-part-mesasurement.webp")}}
 
 - Green is the damaged, injection molded original that I received.
 - Yellow is an early [FFF](https://en.wikipedia.org/wiki/Fused_filament_fabrication) prototype of mine. Still need to improve the thread parameters and I've yet to incorporate modification requests.
 
-{{ image(src="img/devlog/2026-04-13-prototype-v3.webp")}}
+{{ image(src="img/micro/2026-04-13-prototype-v3.webp")}}
 
 ---
 
@@ -744,7 +743,7 @@ Setting up a colocated lab setup at the [local Hackerspace](https://hswro.org/),
 
 It's a bit janky (the ThinkCentre), but it gets the job done for now. It'll be hosting backups, this blog, and running some ephemeral jobs. Hoping to upgrade it to a mirrored ZFS pool in the future, once SSD prices get more reasonable.
 
-{{ image(src="img/devlog/2026-04-12-colo-hswro.webp")}}
+{{ image(src="img/micro/2026-04-12-colo-hswro.webp")}}
 
 ---
 
@@ -754,7 +753,7 @@ Started renovating my [Laney TF200-II](https://www.ultimate-guitar.com/reviews/g
 
 Pausing this until the replacement socket arrives.
 
-{{ image(src="img/devlog/2026-04-06-amp-maintenance.webp")}}
+{{ image(src="img/micro/2026-04-06-amp-maintenance.webp")}}
 
 ---
 
@@ -772,7 +771,7 @@ Printing a couple under-desk cable management items:
 - [Under Desk Cable Management Hook](https://www.printables.com/make/3331490)
 - [Dell 130w Laptop PSU mount](https://www.printables.com/make/3331485)
 
-{{ image(src="img/devlog/2026-03-29-cable-mgmt-print.webp")}}
+{{ image(src="img/micro/2026-03-29-cable-mgmt-print.webp")}}
 
 ---
 
@@ -782,11 +781,11 @@ Last day of KubeCon, no booth duty today! Finally had more time to talk with som
 
 Got a latest-gen sample of ASML's wafers:
 
-{{ image(src="img/devlog/2026-03-27-asml-stroopwafel.webp")}}
+{{ image(src="img/micro/2026-03-27-asml-stroopwafel.webp")}}
 
 Goodbye Amsterdam :airplane:!
 
-{{ image(src="img/devlog/2026-03-26-flight-back-home.webp")}}
+{{ image(src="img/micro/2026-03-26-flight-back-home.webp")}}
 
 ---
 
@@ -794,15 +793,15 @@ Goodbye Amsterdam :airplane:!
 
 KubeCon booth duty, day two. Demos, talks, hands-on labs. Lost my voice 😅.
 
-{{ image(src="img/devlog/2026-03-25-kubecon-lke-demo.webp" )}}
+{{ image(src="img/micro/2026-03-25-kubecon-lke-demo.webp" )}}
 
 Prusa made a collab with Grafana, demoing a MK4 printer with the [Prusa Prometheus exporter](https://github.com/pubeldev/prusa_exporter).
 
-{{ image(src="img/devlog/2026-03-25-prusa-grafana.webp")}}
+{{ image(src="img/micro/2026-03-25-prusa-grafana.webp")}}
 
 Also visited a cheese shop near the [_RAI exhibition centre_](https://www.rai.nl/en), called [_Zuivelhoeve by Kaashuis Tromp_](https://www.openstreetmap.org/node/2818007183#map=16/52.34709/4.89599). Left with ~2.5kg of 5 fancy cheeses 🤤.
 
-{{ image(src="img/devlog/2026-03-25-cheese-shop.webp")}}
+{{ image(src="img/micro/2026-03-25-cheese-shop.webp")}}
 
 ---
 
@@ -812,7 +811,7 @@ Working the booth at KubeCon, doing live demos, discussing the customers' needs 
 
 This is equally fun and demanding. I'd totally do it again on a future conference, but I'll try to go easier on my voice.
 
-{{ image(src="img/devlog/2026-03-24-kubecon-akamai-booth.webp")}}
+{{ image(src="img/micro/2026-03-24-kubecon-akamai-booth.webp")}}
 
 Also met my future team in person, hehe 😸. Not spoiling my destination just yet 🤫.
 
@@ -822,7 +821,7 @@ Also met my future team in person, hehe 😸. Not spoiling my destination just y
 
 First day of KubeCon! Today it's all talks, the expo starts tomorrow.
 
-{{ image(src="img/devlog/2026-03-23-kubecon-lightning-talks.webp")}}
+{{ image(src="img/micro/2026-03-23-kubecon-lightning-talks.webp")}}
 
 Met the [Prusa Research](https://github.com/prusa3d) platform dev team over lunch!
 
@@ -832,9 +831,9 @@ Met the [Prusa Research](https://github.com/prusa3d) platform dev team over lunc
 
 Flying to Amsterdam for KubeCon Europe 2026 :airplane:!
 
-{{ image(src="img/devlog/2026-03-22-flying-to-kubecon.webp") }}
+{{ image(src="img/micro/2026-03-22-flying-to-kubecon.webp") }}
 
-{{ image(src="img/devlog/2026-03-22-amsterdam-rai-kubecon.webp" ) }}
+{{ image(src="img/micro/2026-03-22-amsterdam-rai-kubecon.webp" ) }}
 
 ---
 
@@ -842,7 +841,7 @@ Flying to Amsterdam for KubeCon Europe 2026 :airplane:!
 
 Ran the first several-hour print on the Prusa MK4. The Prusa finished it not only quicker than the older Ender 3 (5,5 hours instead of 16 hours), it also executed the job at a higher resolution — 0.2mm layers with a 0.4mm nozzle, instead of 0.28mm layers with a 0.6mm nozzle. There are some [VFAs](https://web.archive.org/web/20260404143308/https://www.wevolver.com/article/3d-printing-vfa-vertical-fine-artifacts-and-how-to-control-them), which I couldn't care less about.
 
-{{ image(src="img/devlog/2026-03-11-lenovo-tiny-rackmount-print.webp" )}}
+{{ image(src="img/micro/2026-03-11-lenovo-tiny-rackmount-print.webp" )}}
 
 ---
 
@@ -850,11 +849,11 @@ Ran the first several-hour print on the Prusa MK4. The Prusa finished it not onl
 
 Got a Prusa MK4, with the MK4S upgrade kit and a [Sovol SH02](https://www.sovol3d.com/products/sovol-sh02-3d-printing-filament-dryer-box) filament dryer.
 
-{{ image(src="img/devlog/2026-03-08-prusa-mk4-luna.webp")}}
+{{ image(src="img/micro/2026-03-08-prusa-mk4-luna.webp")}}
 
 The UX is genuinely amazing in comparison to the Ender 3, especially with built-in network connectivity and [PrusaLink](https://help.prusa3d.com/article/prusa-connect-and-prusalink-explained_302608).
 
-{{ image(src="img/devlog/2026-03-08-prusa-mk4-printing.webp")}}
+{{ image(src="img/micro/2026-03-08-prusa-mk4-printing.webp")}}
 
 If you're in the world of 3D printing, you might be wondering why I didn't get a [Bambu Lab](https://bambulab.com/en) unit. I've considered that option, but Bambu Lab is missing or actively opposing several core qualities that Prusa _does_ have:
 
@@ -870,7 +869,7 @@ I will support repairability and openness any day, over the anti-consumer practi
 
 ESP32-CAM arrived, but unfortunately the camera module is dead on arrival. The experience with ESP32-CAM overall is quite finicky, requires a bit of effort. To be honest, for future projects I might just spend a bit more money, but get a working LAN-only camera right away.
 
-{{ image(src="img/devlog/2026-03-07-esp32cam.webp")}}
+{{ image(src="img/micro/2026-03-07-esp32cam.webp")}}
 
 In other news, my Ender 3 messed up yet another 16h print towards the end of it 🫠. The Ender 3 had a good run since 2018, but upgrading it is just not-viable, and would require replacing most of the printer. Looking at used Prusa printers locally.
 
@@ -882,11 +881,11 @@ TIL [sbrin/lopaka](https://github.com/sbrin/lopaka) - a FOSS graphics editor for
 
 Finally got a working 32GB DDR4 SODIMM stick of RAM!
 
-{{ image(src="img/devlog/2026-03-06-ram-good.webp")}}
+{{ image(src="img/micro/2026-03-06-ram-good.webp")}}
 
 The `pve-01` hypervisor is now maxed out on RAM.
 
-{{ image(src="img/devlog/2026-03-06-pve-01-maxed-out.webp") }}
+{{ image(src="img/micro/2026-03-06-pve-01-maxed-out.webp") }}
 
 ---
 
@@ -894,7 +893,7 @@ The `pve-01` hypervisor is now maxed out on RAM.
 
 Testing yet another set of used 32GB DDR4 SODIMM sticks. One is borked, one is fine. Sending one back.
 
-{{ image(src="img/devlog/2026-03-05-memtest.webp") }}
+{{ image(src="img/micro/2026-03-05-memtest.webp") }}
 
 Looking forward to the end of the rampocalypse.
 
@@ -927,7 +926,7 @@ cat /dev/urandom | pv --rate-limit 100k | nc localhost 9999
 
 Also, got a used stick of RAM for my hypervisor and it has bad regions :cry:. Luckily the sender agreed to take it back.
 
-{{ image(src="/img/devlog/2026-03-03-memtest.webp")}}
+{{ image(src="/img/micro/2026-03-03-memtest.webp")}}
 
 ---
 
@@ -936,7 +935,7 @@ Also, got a used stick of RAM for my hypervisor and it has bad regions :cry:. Lu
 TIL curl can do client-side rate limiting.
 
 ```sh
-curl --limit-rate 10k https://majabojarska.dev/devlog/
+curl --limit-rate 10k https://majabojarska.dev/micro/
 ```
 
 ---
@@ -1001,7 +1000,7 @@ Watching [this webinar about Talos Linux security](https://opensourcesecurity.io
 
 - TIL about [Retrosizer](https://retrosizer.com/?rg-35xx-h:0,0&credit-card:147,2) — a web reference for true retro handheld console sizes.
 - The [Anbernic RG35XX series](https://anbernic.com/products/rg35xx-h) has 1GB of RAM and a quad-core 1.5GHz ARM CPU. I think I could squeeze a K3s kubelet into it 🤔. Also, I totally dig transparent cases exposing the internal circuitry. I mean, just look at [this](https://anbernic.com/products/rg35xx-h):
-  {{ image(src="/img/devlog/2026-02-20-anbernic-rg35xx-h.webp")}}
+  {{ image(src="/img/micro/2026-02-20-anbernic-rg35xx-h.webp")}}
 - TIL there's an active homebrew GBA development community — [gbadev.net](https://gbadev.net/getting-started.html).
 
 ---
@@ -1010,8 +1009,8 @@ Watching [this webinar about Talos Linux security](https://opensourcesecurity.io
 
 Assembled the [Sensorbox v2](https://www.printables.com/model/1079858-3d-printer-emission-sensor-array-sensorbox-v2).
 
-{{ image(src="img/devlog/2026-02-19-sensorbox-front.webp")}}
-{{ image(src="img/devlog/2026-02-19-sensorbox-inside.webp")}}
+{{ image(src="img/micro/2026-02-19-sensorbox-front.webp")}}
+{{ image(src="img/micro/2026-02-19-sensorbox-inside.webp")}}
 
 ---
 
@@ -1028,7 +1027,7 @@ Reading about the [RED method](https://grafana.com/blog/the-red-method-how-to-in
 
 Also, an evening with [Leprous](https://leprous.net/) 🤟:fire:
 
-{{ image(src="/img/devlog/2026-02-17-leprous.webp")}}
+{{ image(src="/img/micro/2026-02-17-leprous.webp")}}
 
 ---
 
@@ -1038,7 +1037,7 @@ Also, an evening with [Leprous](https://leprous.net/) 🤟:fire:
 - Researching PCIe disk controllers for my M920q machine. Found this [LSI Host Bus Adapter (HBA) Power Consumption Comparison](https://www.servethehome.com/lsi-host-bus-adapter-hba-power-consumption-comparison/) from ServeTheHome.
 - Re-enabled [kube-prometheus-stack](https://artifacthub.io/packages/helm/prometheus-community/kube-prometheus-stack) in my homelab K3s cluster.
 - Choosing the appropriate ESP32-CAM kit for my cat monitoring needs. Planning to print [this antenna case](https://www.printables.com/model/860533-esp32-camera-case), based on [this design](https://www.printables.com/model/801363-esp32-camera-case). I'll have to modify the lens opening to accommodate the 160° lens, which has a 10.1mm diameter.
-  {{ image(src="img/devlog/2026-02-16-ov2640-160.webp" )}}
+  {{ image(src="img/micro/2026-02-16-ov2640-160.webp" )}}
 
 ---
 
@@ -1079,7 +1078,7 @@ K3s shipped out patch release candidates for the excessive CPU utilization bug o
 ## 2026-02-11
 
 - Finished updating my resume (find it [here](https://github.com/majabojarska/Resume/blob/main/Maja_Bojarska_CV.pdf)).
-- Expanding my [homelab notes](@/posts/homelab-notes.md).
+- Expanding my [homelab notes](@/writing/homelab-notes.md).
 
 ---
 
@@ -1095,7 +1094,7 @@ Updating my resume.
 
 Also, CAT8 cable:
 
-{{ image(src="img/devlog/2026-02-09-cat8-cable.webp") }}
+{{ image(src="img/micro/2026-02-09-cat8-cable.webp") }}
 
 ---
 
@@ -1132,7 +1131,7 @@ Accidentally dropped an [Amidon FT140-43](https://amidoncorp.com/ft-140-43/) whe
 
 I'll admit, it's not the cleanest job, but it's better than nothing. Planning to build a 49:1 unun with two of these.
 
-{{ image(src="img/devlog/2026-02-01-ferrite-core.webp") }}
+{{ image(src="img/micro/2026-02-01-ferrite-core.webp") }}
 
 ---
 
@@ -1150,7 +1149,7 @@ Setting up [Renovate](https://github.com/renovatebot/renovate) for my homelab.
 - Added new blog sections:
   - [/about](/about)
   - [/cat](/cat)
-- Wrote a post on [clock-safe reboots in OpenWRT](@/posts/openwrt-clock-safe-reboot.md)
+- Wrote a post on [clock-safe reboots in OpenWRT](@/writing/openwrt-clock-safe-reboot.md)
 
 ---
 
@@ -1158,17 +1157,17 @@ Setting up [Renovate](https://github.com/renovatebot/renovate) for my homelab.
 
 Here's a picture of Luna
 
-{{ image(src="img/devlog/2026-01-22-luna.webp" )}}
+{{ image(src="img/micro/2026-01-22-luna.webp" )}}
 
 ## 2026-01-20
 
 Second attempt at QSO on the shortwave bands, with an abandoned shipping container's wall used as the antenna. My Xiegu G90's tuner managed to tune the entire 40m amateur band to a SWR < 1.3 (pretty crazy huh). Didn't make a contact this time, presumably due to the waning propagation conditions in the region and lots of active high-power stations.
 
-{{ image(src="img/devlog/2026-01-20-40m-xiegu.webp" )}}
+{{ image(src="img/micro/2026-01-20-40m-xiegu.webp" )}}
 
 Tried to spot the northern aurora borealis caused by the [G4 geomagnetic storm](https://www.swpc.noaa.gov/news/g4-severe-geomagnetic-storm-levels-reached-19-jan-2026). Couldn't see any with the naked eye, saw something resembling the phenomenon through a long-exposure photo taken through my phone's tiny sensor.
 
-{{ image(src="img/devlog/2026-01-20-aurora.webp" )}}
+{{ image(src="img/micro/2026-01-20-aurora.webp" )}}
 
 ---
 
@@ -1196,7 +1195,7 @@ Tried to spot the northern aurora borealis caused by the [G4 geomagnetic storm](
 
 Finished and installed my DIY Kallax-style cabinet. Finally have a place to keep my lab gear neat and tidy.
 
-{{ image(src="img/devlog/2026-01-17-cabinet.webp")}}
+{{ image(src="img/micro/2026-01-17-cabinet.webp")}}
 
 Lots of love to my friends, who helped and advised me throughout the project :heart:.
 
@@ -1224,7 +1223,7 @@ Got my own ultrasonic cleaner, to which I have several comments:
 
 Calibrating the [smart-cat-litter-box](https://github.com/majabojarska/smart-cat-litter-box).
 
-{{ image(src="img/devlog/2026-01-07-calibrating-cat-litter-box.webp")}}
+{{ image(src="img/micro/2026-01-07-calibrating-cat-litter-box.webp")}}
 
 The above is a time series of my cat doing her business in the litter box. The load cell array detects as low as a ~20g weight difference, which provides enough resolution to detect very minute movement. In the above picture:
 
@@ -1243,7 +1242,7 @@ If only I knew how to build a statistical model to analyze different aspects of 
 
 Finished printing rack mounts for my friend's homelab. These are the first prints I did on a PEI powder sheet. I'm very happy with how the bottom layers turned out.
 
-{{ image(src="img/devlog/2026-01-06-rackmount-prints.webp")}}
+{{ image(src="img/micro/2026-01-06-rackmount-prints.webp")}}
 
 ---
 
@@ -1253,7 +1252,7 @@ Testing how far I can go with overhangs at 0.3mm layer height, with a 0.6mm nozz
 
 I know, the print is not looking perfect around the digits, but I'm mostly printing functional objects. First and foremost they're supposed to be durable and print reasonably fast. Aesthetics are nice to have, but not really a priority.
 
-{{ image(src="img/devlog/2026-01-04-overhang-test.webp")}}
+{{ image(src="img/micro/2026-01-04-overhang-test.webp")}}
 
 ---
 
@@ -1263,12 +1262,12 @@ I know, the print is not looking perfect around the digits, but I'm mostly print
   Disclaimers:
   1. Generally, XT60F plugs are used for power sources (like a bench PSU, or battery). Conversely, XT60M plugs are used for power sinks (end devices). That is because it's far more difficult to accidentally short an XT60F. However, charging a battery is an acceptable exception to this rule.
   2. LiFePO4 batteries must be first charged with a constant-current (CC) source, until they reach 3,6V per cell. The current must be chosen appropriately to the battery's capacity, best not to exceed 1C. Then, the battery should be topped up with a constant-voltage (CV) source. Sources vary on how long this should take. My battery's BMS takes care of balancing and CV cut-off at the end. RTFM before attempting this on your own!
-     {{ image(src="img/devlog/2026-01-03-xt60m-bananam-adapter.webp")}}
-     {{ image(src="img/devlog/2026-01-03-charging-lifepo4.webp")}}
+     {{ image(src="img/micro/2026-01-03-xt60m-bananam-adapter.webp")}}
+     {{ image(src="img/micro/2026-01-03-charging-lifepo4.webp")}}
 - Trying out a new PEI powder sheet for the print bed.
-  {{ image(src="img/devlog/2026-01-03-pei-sheet-print.webp")}}
+  {{ image(src="img/micro/2026-01-03-pei-sheet-print.webp")}}
 - Working on my home office/workshop cabinet. First time I'm fitting hinges onto a cabinet door.
-  {{ image(src="img/devlog/2026-01-03-cabinet-hinges.webp")}}
+  {{ image(src="img/micro/2026-01-03-cabinet-hinges.webp")}}
 - TIL about [this KORAD lab PSU mod](https://github.com/profi-max/Modern_KORAD) adding networking and far better control features to the _KA3005_ PSUs.
 
 ---
@@ -1277,11 +1276,11 @@ I know, the print is not looking perfect around the digits, but I'm mostly print
 
 - Used an abandoned shipping container on a hill as a makeshift shortwave antenna. Xiegu G90 managed to tune it to SWR < 1.2 across the 40m band. The weather was cold and damp, so I didn't stick around long, by managed to make a QSO with [SN3WWA](https://www.qrz.com/db/SN3WWA).
 
-  {{ image(src="img/devlog/2026-01-02-shipping-container-antenna.webp") }}
+  {{ image(src="img/micro/2026-01-02-shipping-container-antenna.webp") }}
 
 - Printed some [plastic feet paddings](https://www.printables.com/model/1126958-just-another-50kg-load-cell-holderadapter-with-rub/comments) for the load cells in my [smart-cat-litter-box](https://github.com/majabojarska/smart-cat-litter-box) project. The metal feet were quite noisy at could potentially scratch my floors. Added some felt later on.
 
-  {{ image(src="img/devlog/2026-01-02-cat-litter-box-load-cell.webp") }}
+  {{ image(src="img/micro/2026-01-02-cat-litter-box-load-cell.webp") }}
 
 ---
 
@@ -1289,7 +1288,7 @@ I know, the print is not looking perfect around the digits, but I'm mostly print
 
 - Used my balcony's railing as an antenna for shortwave radio reception, on the 80m band. Listened some Polish hams making contacts at night.
 
-  {{ image(src="img/devlog/2026-01-01-xiegu.webp" )}}
+  {{ image(src="img/micro/2026-01-01-xiegu.webp" )}}
 
 ---
 
@@ -1301,11 +1300,11 @@ Participated in the [SP6ZHP](https://www.qrz.com/db/SP6ZHP) SSTV mission. Receiv
 
 The radiosonde reached an altitude of 16km and speeds of over 120km/h – and it's just a hot air balloon! It also got very cold, measuring under -80°C 🥶. It (crash) landed somewhere in Czechia.
 
-{{ image(src="img/devlog/2025-12-31-sstv-setup.webp")}}
+{{ image(src="img/micro/2025-12-31-sstv-setup.webp")}}
 
-{{ image(src="img/devlog/2025-12-31-sstv-sp6zhp.webp")}}
+{{ image(src="img/micro/2025-12-31-sstv-sp6zhp.webp")}}
 
-{{ image(src="img/devlog/2025-12-31-radio-sonde-map.webp")}}
+{{ image(src="img/micro/2025-12-31-radio-sonde-map.webp")}}
 
 ---
 
@@ -1313,7 +1312,7 @@ The radiosonde reached an altitude of 16km and speeds of over 120km/h – and it
 
 Reflashing my Tasmota smart plugs with ESPHome. Working out the power measurement quirks.
 
-{{ image(src="img/devlog/2025-12-27-bl0937.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-12-27-bl0937.webp", alt="", position="center") }}
 
 ---
 
@@ -1321,7 +1320,7 @@ Reflashing my Tasmota smart plugs with ESPHome. Working out the power measuremen
 
 Got the scanner up and running. Replaced the funky power connector with a common one with the same PCB footprint, installed the [drivers](https://wiki.archlinux.org/title/SANE/Scanner-specific_problems#Epson_Perfection_1670/2480/2580/3490/3590) ([sane-epson-perfection-firmware](https://aur.archlinux.org/packages/sane-epson-perfection-firmware)), and scanned some objects successfully.
 
-{{ image(src="img/devlog/2025-12-24-scanner.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-12-24-scanner.webp", alt="", position="center") }}
 
 ---
 
@@ -1331,7 +1330,7 @@ Building a new, Kallax-like cabinet for my office/lab. Same length as a 4x1 Kall
 
 Shout out to my friend – who shall remain anonymous – for helping me cut the raw materials on a miter saw.
 
-{{ image(src="img/devlog/2025-12-23-cabinet-wip.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-12-23-cabinet-wip.webp", alt="", position="center") }}
 
 ---
 
@@ -1339,7 +1338,7 @@ Shout out to my friend – who shall remain anonymous – for helping me cut the
 
 Got a free document/photo scanner from e-waste – [Epson Perfection 3490 Photo](https://epson.com/Support/Scanners/Perfection-Series/Epson-Perfection-3490-Photo/s/SPT_B11B177011). Disassembling and performing an initial diagnosis.
 
-{{ image(src="img/devlog/2025-12-22-scanner-mainboard.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-12-22-scanner-mainboard.webp", alt="", position="center") }}
 
 ---
 
@@ -1377,7 +1376,7 @@ TIL [molly-guard](https://manpages.ubuntu.com/manpages/focal/man8/molly-guard.8.
 - Deployed the [Sealed Secrets](https://github.com/bitnami-labs/sealed-secrets) operator in my homelab. This is a potential alternative to using Bitwarden as my secret store, via [ESO](https://external-secrets.io/).
 - Printed and installed the mainboard enclosure for the [smart-cat-litter-box](https://github.com/majabojarska/smart-cat-litter-box) project
 
-  {{ image(src="img/devlog/2025-12-16-enclosure.webp", alt="", position="center") }}
+  {{ image(src="img/micro/2025-12-16-enclosure.webp", alt="", position="center") }}
 
 ---
 
@@ -1385,7 +1384,7 @@ TIL [molly-guard](https://manpages.ubuntu.com/manpages/focal/man8/molly-guard.8.
 
 Finished designing the enclosure for my [Smart Cat Litter Box](https://github.com/majabojarska/smart-cat-litter-box) project.
 
-{{ image(src="img/devlog/2025-12-15-3d-enclosure.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-12-15-3d-enclosure.webp", alt="", position="center") }}
 
 ---
 
@@ -1399,11 +1398,11 @@ Wrote a [guide for the ESP-02S/TYWE2S programming jig](https://forum.hswro.org/t
 
 Printed some [silica gel containers](https://www.printables.com/model/65922-silica-gel-spool-container/) for drying filament.
 
-{{ image(src="img/devlog/2025-12-14-silica-gel-containers.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-12-14-silica-gel-containers.webp", alt="", position="center") }}
 
 Tried using my balcony's railing as an improvised shortwave antenna. It appears it tunes quite nicely on the lower end of the 40m band. I've actually managed to receive an [FT8](https://en.wikipedia.org/wiki/FT8) transmission at around 7.077 MHz.
 
-{{ image(src="img/devlog/2025-12-13-balcony-railing-as-antenna.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-12-13-balcony-railing-as-antenna.webp", alt="", position="center") }}
 
 ---
 
@@ -1413,7 +1412,7 @@ Tried using my balcony's railing as an improvised shortwave antenna. It appears 
 - TIL about [YAPP_Box](https://github.com/mrWheel/YAPP_Box), a parametric, OpenSCAD project box framework.
 - Designing an enclosure for the mainboard of my [smart-cat-litter-box](https://github.com/majabojarska/smart-cat-litter-box).
 
-{{ image(src="img/devlog/2025-12-10-yapp-enclosure-design.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-12-10-yapp-enclosure-design.webp", alt="", position="center") }}
 
 ---
 
@@ -1424,8 +1423,8 @@ Tried using my balcony's railing as an improvised shortwave antenna. It appears 
   - Assembling the platform.
   - Developing the ESPHome-based firmware.
 
-{{ image(src="img/devlog/2025-12-09-load-cell-holder-prints.webp", alt="", position="center") }}
-{{ image(src="img/devlog/2025-12-09-cat-litter-box-platform-underside.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-12-09-load-cell-holder-prints.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-12-09-cat-litter-box-platform-underside.webp", alt="", position="center") }}
 
 ---
 
@@ -1433,7 +1432,7 @@ Tried using my balcony's railing as an improvised shortwave antenna. It appears 
 
 Finished modding the Xiaomi 3H purifier. Reassembled, added to Home Assistant, works like a charm. I took plenty of notes and will do a write-up about this process.
 
-{{ image(src="img/devlog/2025-12-08-esphome-hass-purifier.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-12-08-esphome-hass-purifier.webp", alt="", position="center") }}
 
 ---
 
@@ -1441,7 +1440,7 @@ Finished modding the Xiaomi 3H purifier. Reassembled, added to Home Assistant, w
 
 Flashing the Xiaomi 3H purifier mainboard with [esphome-miot](https://github.com/dhewg/esphome-miot)
 
-{{ image(src="img/devlog/2025-12-07-esphome-purifier.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-12-07-esphome-purifier.webp", alt="", position="center") }}
 
 ---
 
@@ -1449,7 +1448,7 @@ Flashing the Xiaomi 3H purifier mainboard with [esphome-miot](https://github.com
 
 Volunteered as an instructor at a soldering workshop for children. Taught basic soldering techniques and safety practices to 4 kids, while assembling a blinking PCB bear. I truly hope it piqued their interest in STEM ✨.
 
-{{ image(src="img/devlog/2025-12-05-lutowanie.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-12-05-lutowanie.webp", alt="", position="center") }}
 
 ---
 
@@ -1463,7 +1462,7 @@ Gave a guest lecture at Politechnika Wrocławska, on the topics of development e
 
 Finished disassembling my [Xiaomi Mi Air Purifier 3H](https://www.mi.com/global/support/article/KA-04677/). I'll probably flash it sometime next weekend.
 
-{{ image(src="img/devlog/2025-11-30-xiaomi-3h-purifier-mainboard.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-11-30-xiaomi-3h-purifier-mainboard.webp", alt="", position="center") }}
 
 ---
 
@@ -1503,7 +1502,7 @@ TIL that while [CNPG](https://cloudnative-pg.io/documentation/current/) does not
 
 Received my first batch of ZigBee devices for home automation. Yet to setup [Zigbee2MQTT](https://www.zigbee2mqtt.io/) and the [Mosquitto](https://mosquitto.org/) broker.
 
-{{ image(src="img/devlog/2025-11-24-env-sensor.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-11-24-env-sensor.webp", alt="", position="center") }}
 
 ---
 
@@ -1511,8 +1510,8 @@ Received my first batch of ZigBee devices for home automation. Yet to setup [Zig
 
 Jailbroke [TYWE2S](https://developer.tuya.com/en/docs/iot/wifie2smodule?id=K9605u79tgxug)-based, Tuya-only smart plugs into local-only, ESP-based ([ESP8285](https://documentation.espressif.com/0a-esp8285_datasheet_en.html)), Tasmota smart plugs. I will be migrating these to [ESPHome](https://esphome.io/) later on, as that's my preferred ecosystem. Tasmota was just the first thing I happened to flash successfully on the day before :grin:.
 
-{{ image(src="img/devlog/2025-11-23-esp02s-plug-soldering.webp", alt="", position="center") }}
-{{ image(src="img/devlog/2025-11-23-tasmota-web-ui.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-11-23-esp02s-plug-soldering.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-11-23-tasmota-web-ui.webp", alt="", position="center") }}
 
 ---
 
@@ -1530,7 +1529,7 @@ Luckily a friend from the [Hackerspace](https://hswro.org/) – who's a CNC mach
 
 This was my first hands-on encounter with [pogo pins](https://en.wikipedia.org/wiki/Pogo_pin). They're great, but also quite delicate. Just holding them with pliers, while attempting to press-fit into a housing, can block the movement of the sprint-loaded mechanism, or at least cause it to not glide as smoothly. I'll definitely be getting some of these for my electronics lab.
 
-{{ image(src="img/devlog/2025-11-22-esp02s-adapter.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-11-22-esp02s-adapter.webp", alt="", position="center") }}
 
 I will be making an in-depth post about this, once I take better pictures of the setup.
 
@@ -1555,7 +1554,7 @@ I will be making an in-depth post about this, once I take better pictures of the
 
 I'm now officially a licenced ham radio amateur!
 
-{{ image(src="img/devlog/2025-11-19-callsign-sp6cat.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-11-19-callsign-sp6cat.webp", alt="", position="center") }}
 
 Looking forward to making my first QSO 🥳.
 
@@ -1564,7 +1563,7 @@ Looking forward to making my first QSO 🥳.
 ## 2025-11-15
 
 - Upgraded Immich to 2.2.3, hit issues with startup, reporting errors relating to the pgvecto.rs to VectorChord migration. Followed the [TrueCharts migration guide](https://trueforge.org/truetech/truecharts/charts/stable/immich/migrate-to-vectorchord/) to resolve this issue.
-- Wrote down some [notes on ZFS](@/posts/zfs-notes.md)
+- Wrote down some [notes on ZFS](@/writing/zfs-notes.md)
 
 ---
 
@@ -1574,8 +1573,8 @@ Deployed [stakater/Reloader](https://github.com/stakater/Reloader) to my K3s clu
 
 Fixed the network switch sag:
 
-{{ image(src="img/devlog/2025-11-13-network-switch-sag-pre-fix.webp", alt="", position="center") }}
-{{ image(src="img/devlog/2025-11-13-network-switch-sag-post-fix.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-11-13-network-switch-sag-pre-fix.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-11-13-network-switch-sag-post-fix.webp", alt="", position="center") }}
 
 ---
 
@@ -1594,7 +1593,7 @@ I've completed my main server's disk pool rework. Ended up doing a ZFS mirror (2
 My network switch rackmount is sagging a bit, presumably due to the extended low heat coming off of the machine right below it.
 I've desiged a simple frame that wedges right into the existing mount, straightening the whole assembly back up.
 
-{{ image(src="img/devlog/2025-11-11-slicer-preview.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-11-11-slicer-preview.webp", alt="", position="center") }}
 
 ---
 
@@ -1604,7 +1603,7 @@ Got a ZigBee coordinator dongle for free (antenna too)!
 
 Need to order some sensors now :grin:.
 
-{{ image(src="img/devlog/2025-11-10-zigbee-coordinator.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-11-10-zigbee-coordinator.webp", alt="", position="center") }}
 
 ---
 
@@ -1669,7 +1668,7 @@ Upgraded the firmware on my Netgear GS308Ev4 switch (v1.0.1.3 → v1.0.1.9).
 
 TIL about Python [MappingProxyType](https://docs.python.org/3/library/types.html#types.MappingProxyType), as a way to make tidy, actually read-only, dict-like objects.
 
-Wrote a post about it – [Read-only dictionaries with MappingProxyType](@/posts/mapping-proxy-type.md).
+Wrote a post about it – [Read-only dictionaries with MappingProxyType](@/writing/mapping-proxy-type.md).
 
 ---
 
@@ -1682,7 +1681,7 @@ Wrote a post about it – [Read-only dictionaries with MappingProxyType](@/posts
 
 Here's a cat picture:
 
-{{ image(src="img/devlog/2025-10-26-lunlun.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-10-26-lunlun.webp", alt="", position="center") }}
 
 ---
 
@@ -1735,7 +1734,7 @@ Supports more granular triggers if needed (kind, name).
 
 ## 2025-10-21
 
-TIL about [The Human Only Public License](https://frederic.vanderessen.com/posts/hopl/).
+TIL about [The Human Only Public License](https://frederic.vanderessen.com/writing/hopl/).
 
 ---
 
@@ -1749,7 +1748,7 @@ TIL about [topolvm](https://github.com/topolvm/topolvm), a persistent local stor
 
 Found this amazing collection of die shot photos over at [happytrees.org](https://happytrees.org/dieshots/). Here's an Intel Xeon MP Gallatin A0 (130nm) ✨:
 
-{{ image(src="img/devlog/2025-10-21-die-shot-happytrees-org.webp", alt="", href="https://happytrees.org/dieshots/File:Intel_Xeon_MP_(Gallatin_A0_130nm)2.jpg", position="center") }}
+{{ image(src="img/micro/2025-10-21-die-shot-happytrees-org.webp", alt="", href="https://happytrees.org/dieshots/File:Intel_Xeon_MP_(Gallatin_A0_130nm)2.jpg", position="center") }}
 
 ---
 
@@ -1772,7 +1771,7 @@ Found this amazing collection of die shot photos over at [happytrees.org](https:
 - Attended [_End of 10_](https://mobilizon.pl/events/75d89fcd-0af5-4028-a921-0b9cac70468c) at the [Wrocław Hackerspace](https://hswro.org/).
   Helped a stranger continue using their Win 10 laptop by migrating it to Linux. They opted for [Fedora Gnome edition](https://fedoraproject.org/workstation/) (nice choice!).
 
-{{ image(src="img/devlog/2025-10-18-hs-wro.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-10-18-hs-wro.webp", alt="", position="center") }}
 
 ---
 
@@ -1789,7 +1788,7 @@ I've been setting up a couple new repos recently, and the UX around adding a GH 
 - You need to search for the job's name for it to appear on the list.
 - Searching for the workflow's name does NOT work. Meaning, I need to match the exact **job name** starting characters in my search query, in order for the job to appear on the list to select from.
 
-{{ image(src="img/devlog/2025-10-17-spongebob-screaming-inside.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-10-17-spongebob-screaming-inside.webp", alt="", position="center") }}
 
 ---
 
@@ -1832,15 +1831,15 @@ Went to [KCD Warsaw 2025](https://community.cncf.io/events/details/cncf-kcd-wars
 
 I can recommend the [KubeEdge](https://kubeedge.io/) presentation (once the recording comes out). I still have some reservations in regard to the suitability of using first-class Kubernetes objects for implementing edge device management (think IoT sensors). However, I'll need to educate myself better on the problem domain, before I'm able to form an opinion. Regardless, it was a good presentation!
 
-{{ image(src="img/devlog/2025-10-09-kcd-warsaw-2025-kubeedge.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-10-09-kcd-warsaw-2025-kubeedge.webp", alt="", position="center") }}
 
 Another talk I found interesting was about [driving a major shift in OpenTelemetry Logs](https://github.com/pellared/otel-logs-talk) by [pellared](https://github.com/pellared). Also TIL about [Slidev](https://sli.dev/) – a markdown-based slide renderer.
 
-{{ image(src="img/devlog/2025-10-09-otel-logs-talk.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-10-09-otel-logs-talk.webp", alt="", position="center") }}
 
 Here's my swag haul 😎
 
-{{ image(src="img/devlog/2025-10-09-kcd-warsaw-2025-swag.webp", alt="", position="center") }}
+{{ image(src="img/micro/2025-10-09-kcd-warsaw-2025-swag.webp", alt="", position="center") }}
 
 ---
 
@@ -1848,7 +1847,7 @@ Here's my swag haul 😎
 
 Printed and assembled another one [Asometech PD PSU rack mount](https://www.printables.com/model/1301563-asometech-140w-pd-psu-10-rack-mount) for my friend.
 
-{{ image(src="img/devlog/2025-10-07-print-1.webp", alt="3D printed rack mount for PSU", position="center") }}
+{{ image(src="img/micro/2025-10-07-print-1.webp", alt="3D printed rack mount for PSU", position="center") }}
 
 ---
 
@@ -1878,7 +1877,7 @@ Finished my cable hanger. Finally got an easily-accessible place to store cables
 
 Kudos to _b2vn_ for the [OpenSCAD parametric model](https://www.thingiverse.com/thing:4089728).
 
-{{ image(src="img/devlog/2025-09-21-cable-holder.webp", alt="Cable hanger.", position="center") }}
+{{ image(src="img/micro/2025-09-21-cable-holder.webp", alt="Cable hanger.", position="center") }}
 
 ---
 
@@ -1890,7 +1889,7 @@ Printing [elements](https://www.thingiverse.com/thing:4089728) for my wall-mount
 
 ## 2025-09-18
 
-TIL you can calibrate your oven by using the melting point of sucrose as a temperature reference [[1](https://www.cookingforgeeks.com/blog/posts/the-sweet-way-to-calibrate-your-oven/)].
+TIL you can calibrate your oven by using the melting point of sucrose as a temperature reference [[1](https://www.cookingforgeeks.com/blog/writing/the-sweet-way-to-calibrate-your-oven/)].
 
 ---
 
@@ -1941,7 +1940,7 @@ The Tailscale/NixOS issue from [2025-09-07](#2025-09-07) has been [fixed upstrea
 
 Fixing the stuck lidar drive in my robot vacuum. I'll make a short post out of this.
 
-{{ image(src="img/devlog/2025-09-14-lidar.webp", alt="Lidar unit in Roborock Q7 Max.", position="center") }}
+{{ image(src="img/micro/2025-09-14-lidar.webp", alt="Lidar unit in Roborock Q7 Max.", position="center") }}
 
 ---
 
@@ -2012,13 +2011,13 @@ Wee infra maintenance. Pulled in the in-flight patch for current Tailscale kerne
 
 ## 2025-09-05
 
-Performed stress testing of my [ham radio PSU](@/posts/ham-radio-psu.md) under thermal vision. Used a 50Ω dummy load to sink the transceiver's antenna output.
+Performed stress testing of my [ham radio PSU](@/writing/ham-radio-psu.md) under thermal vision. Used a 50Ω dummy load to sink the transceiver's antenna output.
 
-{{ image(src="img/devlog/2025-09-05-thermal-dummy-load.webp", alt="Thermal vision view of dummy antenna load.", position="center") }}
+{{ image(src="img/micro/2025-09-05-thermal-dummy-load.webp", alt="Thermal vision view of dummy antenna load.", position="center") }}
 
 The PSU performed well under a continuous ~6A load. Funnily enough, the bright spot on the photo below is a 510Ω resistor, dropping the voltage for the standby status LED. It drops ~10V at 20mA, resulting in 0,2W of total power dissipated as heat. Since it's a 1/4W resistor, it's operating within spec, and the temperature eventually stabilizes around 54°C in room temperature conditions, which is totally safe.
 
-{{ image(src="img/devlog/2025-09-05-thermal-psu.webp", alt="Thermal vision view of my diy ham radio PSU.", position="center") }}
+{{ image(src="img/micro/2025-09-05-thermal-psu.webp", alt="Thermal vision view of my diy ham radio PSU.", position="center") }}
 
 ---
 
@@ -2028,7 +2027,7 @@ The PSU performed well under a continuous ~6A load. Funnily enough, the bright s
 - Creating graphics for my hackerspace's next SSTV radiosonde event. This one will be themed around the beloved cat that hangs around the workshop, named Komódka (after Commodore 64). Learned a lot of Inkscape today, it'sw pretty neat!
 - Trying to figure out why my Calibre-web instance sometimes just fails to ingest a book.
 
-{{ image(src="img/devlog/2025-09-04-komodka-sstv.webp", alt="Komódka SSTV image.", position="center") }}
+{{ image(src="img/micro/2025-09-04-komodka-sstv.webp", alt="Komódka SSTV image.", position="center") }}
 
 ---
 
@@ -2040,7 +2039,7 @@ Trying out the [Nagoya UT-108UV](https://www.nagoya.com.tw/en/product-384544/UT-
 
 ## 2025-09-02
 
-Working on the [ham radio PSU post](@/posts/ham-radio-psu.md).
+Working on the [ham radio PSU post](@/writing/ham-radio-psu.md).
 
 ---
 
@@ -2048,7 +2047,7 @@ Working on the [ham radio PSU post](@/posts/ham-radio-psu.md).
 
 Playing around with [SSTV](https://en.wikipedia.org/wiki/Slow-scan_television). Only at the audio level for now, yet to transmit the first Luna (the cat) on the amateur bands.
 
-{{ image(src="img/devlog/2025-08-31-luna-sstv-android.webp", alt="Luna pondering upon the network cable tester.", position="center") }}
+{{ image(src="img/micro/2025-08-31-luna-sstv-android.webp", alt="Luna pondering upon the network cable tester.", position="center") }}
 
 ---
 
@@ -2058,7 +2057,7 @@ Playing around with [SSTV](https://en.wikipedia.org/wiki/Slow-scan_television). 
 - Upgrading OpenWRT on my [TP-Link Archer C6 v2](https://openwrt.org/toh/tp-link/archer_c6_v2), from old stable [23.05](https://openwrt.org/releases/23.05/start) to [24.10](https://openwrt.org/releases/24.10/start). Reportedly, the 5GHz radio issues are fixed with [24.10.2](https://openwrt.org/releases/24.10/notes-24.10.2).
 - Hit this [tailscale issue (#16966)](https://github.com/tailscale/tailscale/issues/16966) on my NixOS setup. Kudos to [@tetov](https://github.com/tetov) for providing [a workaround](https://github.com/tailscale/tailscale/issues/16966#issuecomment-3239543750).
 
-{{ image(src="img/devlog/2025-08-30-rj45-cable-tester.webp", alt="Luna pondering upon the network cable tester.", position="center") }}
+{{ image(src="img/micro/2025-08-30-rj45-cable-tester.webp", alt="Luna pondering upon the network cable tester.", position="center") }}
 
 ---
 
@@ -2066,7 +2065,7 @@ Playing around with [SSTV](https://en.wikipedia.org/wiki/Slow-scan_television). 
 
 Spent the day operating the [HF0CEBULA](https://www.qrz.com/db/HF0CEBULA) special event ham radio station, which was active for the duration of [Cebula Camp 2025](https://cebula.camp/en). I've made approx. 20 QSOs on the 2m band, which I'm quite proud of – the station made even more QSOs in total that day. Ironically, I think there was more interest in the station's operation (and ham radio in general) on-site from the attendees, than remotely, over the ham frequencies. Good times!
 
-{{ image(src="img/devlog/2025-08-29-cebulacamp.webp", alt="HF0CEBULA special event station.", position="center") }}
+{{ image(src="img/micro/2025-08-29-cebulacamp.webp", alt="HF0CEBULA special event station.", position="center") }}
 
 ---
 
@@ -2080,13 +2079,13 @@ Spent the day operating the [HF0CEBULA](https://www.qrz.com/db/HF0CEBULA) specia
 
 Spent the afternoon on 20/40M bands at the SP6PWT radio club. Operated the [Yaesu FT-710](https://www.yaesu.com/product-detail.aspx?Model=FT-710&CatName=HF%20Transceivers/Amplifiers). Made a couple successful QSOs: `IU1RVT`, `SO8DON`, `ED5FS8`, `IT9DOR`.
 
-{{ image(src="img/devlog/2025-08-26-sp6pwt.webp", alt="Making shortwave contacts at the SP6PWT radio club.", position="center") }}
+{{ image(src="img/micro/2025-08-26-sp6pwt.webp", alt="Making shortwave contacts at the SP6PWT radio club.", position="center") }}
 
 ## 2025-08-24
 
 Today it's just logs, without the dev.
 
-{{ image(src="img/devlog/2025-08-24-forest-logs.webp", alt="Wooden logs in the mountains.", position="center") }}
+{{ image(src="img/micro/2025-08-24-forest-logs.webp", alt="Wooden logs in the mountains.", position="center") }}
 
 ## 2025-08-23
 
@@ -2161,7 +2160,7 @@ Finished deploying [ESO](https://external-secrets.io/latest/) with [Bitwarden in
 
 After some initial `NetworkPolicy` shenanigans, I got my first `ExternalSecret` provisioned successfully, from the now Kube-connected Bitwarden Vault. I'm gradually migrating homelab secrets over there.
 
-{{ image(src="img/devlog/2025-08-16-eso-css.webp", alt="ClusterSecretStore K8s resource list", position="center") }}
+{{ image(src="img/micro/2025-08-16-eso-css.webp", alt="ClusterSecretStore K8s resource list", position="center") }}
 
 I'll probably also roll my own Docker image sources (and builds) for the Bitwarden CLI. Currently I've manually built a custom image, based off of [charlesthomas/bitwarden-cli](https://github.com/charlesthomas/bitwarden-cli). I've submitted some improvements to it in the past, but the maintainer generally isn't very responsive. Once I create my own sources from scratch, the image will be exactly how I need it. Can't promise I'll respond quicker, but I'll definitely make time to intake repo activities once or twice per week. Fingers crossed, hehe 🤞.
 
@@ -2185,8 +2184,8 @@ Deploying the [Arr stack](https://wiki.servarr.com/).
 
 Visited [SP6PWT](https://www.qrz.com/db/SP6PWT), the Student Radio Club of the [Wroclaw University of Science and Technology](https://pwr.edu.pl/en/).
 
-{{ image(src="img/devlog/2025-08-10-sp6pwt.webp", alt="SP6PWT radioamateur club", position="center") }}
-{{ image(src="img/devlog/2025-08-10-sp6pwr-antennas.webp", alt="SP6PWT radioamateur club — part of the antenna system", position="center") }}
+{{ image(src="img/micro/2025-08-10-sp6pwt.webp", alt="SP6PWT radioamateur club", position="center") }}
+{{ image(src="img/micro/2025-08-10-sp6pwr-antennas.webp", alt="SP6PWT radioamateur club — part of the antenna system", position="center") }}
 
 ---
 
@@ -2212,7 +2211,7 @@ For years I've used Spotify, but I'm unhappy about where it's headed as a servic
 
 Finished building my ham radio power supply, everything is working as intended ♥️.
 
-{{ image(src="img/devlog/2025-08-03-server-psu-test-run.webp", alt="Testing my radio power supply", position="center") }}
+{{ image(src="img/micro/2025-08-03-server-psu-test-run.webp", alt="Testing my radio power supply", position="center") }}
 
 I'd still like to do some load testing, to ensure the connectors and wiring are solid, when conducting higher, sustained currents.
 
@@ -2224,7 +2223,7 @@ Went to the local hackerspace to get some change of scenery at the end of the we
 
 Shout out to [_wowkdigital_](https://www.instagram.com/wowkdigital/)!
 
-{{ image(src="img/devlog/2025-08-02-laser-cut-cats.webp", alt="Laser cut Luna and some other kitty", position="center") }}
+{{ image(src="img/micro/2025-08-02-laser-cut-cats.webp", alt="Laser cut Luna and some other kitty", position="center") }}
 
 ---
 
@@ -2232,7 +2231,7 @@ Shout out to [_wowkdigital_](https://www.instagram.com/wowkdigital/)!
 
 Printed the enclosure for my ham radio power supply, wiring is in progress.
 
-{{ image(src="img/devlog/2025-08-01-server-psu-wip.webp", alt="Work in progress on wiring my custom ham radio power supply", position="center") }}
+{{ image(src="img/micro/2025-08-01-server-psu-wip.webp", alt="Work in progress on wiring my custom ham radio power supply", position="center") }}
 
 ---
 
@@ -2240,7 +2239,7 @@ Printed the enclosure for my ham radio power supply, wiring is in progress.
 
 Xiegu G90 comes with a single-fuse power supply cable (positive rail). That's nice of the manufacturer to do, but it's not enough to protect from certain failure modes. To alleviate this risk, I've added another ([littel](https://www.littelfuse.com/))fuse, to the ground wire. Don't be fooled by the red insulation – the fuse socket came pre-wired and sealed, so I had to cut a piece of the original black cable out 😉.
 
-{{ image(src="img/devlog/2025-07-31-littelfuse-radio-cable.webp", alt="Added a second fuse to my Xiegu G90 power supply cable", position="center") }}
+{{ image(src="img/micro/2025-07-31-littelfuse-radio-cable.webp", alt="Added a second fuse to my Xiegu G90 power supply cable", position="center") }}
 
 K0NR shared a [nice write-up](https://www.k0nr.com/wordpress/2020/03/one-fuse-or-two/) on when and why you might wanna have two fuses (one on each lead), instead of one.
 
@@ -2257,7 +2256,7 @@ Writing a post on my homelab rack display (continued).
 Finished rewiring and mapped out the hardware on my modded Petlibro PLAF101.
 Luna (the kitty) provided valuable feedback throughout the process.
 
-{{ image(src="img/devlog/2025-07-29-plaf101.webp", alt="Modded Petlibro PLAF101 internals", position="center") }}
+{{ image(src="img/micro/2025-07-29-plaf101.webp", alt="Modded Petlibro PLAF101 internals", position="center") }}
 
 ---
 
@@ -2265,7 +2264,7 @@ Luna (the kitty) provided valuable feedback throughout the process.
 
 Figuring out how to properly drive the motor and detect axis rotation increments. Will need to add more modwires, since the motor was definitely connected to the underside pins of the [WBR3](https://developer.tuya.com/en/docs/iot/wbr3-module-datasheet?id=K9dujs2k5nriy), which the [ESP-12E](https://www.snapeda.com/parts/ESP8266-12E/ESP-12E/AI-Thinker/datasheet/) does not have.
 
-{{ image(src="img/devlog/2025-07-28-plaf101-motor-driver.webp", alt="ESPHome logs screenshot depicting button binary sensor events", position="center") }}
+{{ image(src="img/micro/2025-07-28-plaf101-motor-driver.webp", alt="ESPHome logs screenshot depicting button binary sensor events", position="center") }}
 
 ---
 
@@ -2273,7 +2272,7 @@ Figuring out how to properly drive the motor and detect axis rotation increments
 
 Flashed ESPHome onto the modded Petlibro PLAF101 board. Configured the basics, mapped out buttons and LEDs.
 
-{{ image(src="img/devlog/2025-07-27-mapping-esphome.webp", alt="ESPHome logs screenshot depicting button binary sensor events", position="center") }}
+{{ image(src="img/micro/2025-07-27-mapping-esphome.webp", alt="ESPHome logs screenshot depicting button binary sensor events", position="center") }}
 
 ---
 
@@ -2281,7 +2280,7 @@ Flashed ESPHome onto the modded Petlibro PLAF101 board. Configured the basics, m
 
 Built a custom [ISP](https://en.wikipedia.org/wiki/In-system_programming) harness for the Petlibro PLAF101 motherboard. Soldered an [ESP-12E](https://www.snapeda.com/parts/ESP8266-12E/ESP-12E/AI-Thinker/datasheet/) module in place of the original [WBR3](https://developer.tuya.com/en/docs/iot/wbr3-module-datasheet?id=K9dujs2k5nriy).
 
-{{ image(src="img/devlog/2025-07-26-plaf101-isp-harness.webp", alt="Custom ISP harness for Petlibro PLAF101 with ESP-12E", position="center") }}
+{{ image(src="img/micro/2025-07-26-plaf101-isp-harness.webp", alt="Custom ISP harness for Petlibro PLAF101 with ESP-12E", position="center") }}
 
 ---
 
@@ -2297,9 +2296,9 @@ Finally repaired my ZFS storage pool. Turns out the USB3/SATA adapter was acting
 
 Replacing the adapter solved the issue. This result is in line with the lack of [SMART](https://en.wikipedia.org/wiki/Self-Monitoring%2C_Analysis_and_Reporting_Technology) errors and no bad blocks detected during full-surface read testing without the adapter. If it was the disk at fault, the failures would have occurred in both environments (regardless of the adapter).
 
-{{ image(src="img/devlog/2025-07-22-usb-sata-controller-chip.webp", alt="USB3/SATA controller chip – JMS578", position="center") }}
+{{ image(src="img/micro/2025-07-22-usb-sata-controller-chip.webp", alt="USB3/SATA controller chip – JMS578", position="center") }}
 
-The original adapter board has a JMicron [JMS578](https://www.jmicron.com/file/download/1013/JMS578_Product+Brief.pdf). Initial analysis shows that adapters using this chip tend to be flaky in terms of power management, disk enumeration, and SMART support. This can be improved by flashing alternative firmware [[1](https://ralimtek.com/posts/2021/jms578/)]. It's certainly an interesting avenue, but it's not a priority to me at the moment.
+The original adapter board has a JMicron [JMS578](https://www.jmicron.com/file/download/1013/JMS578_Product+Brief.pdf). Initial analysis shows that adapters using this chip tend to be flaky in terms of power management, disk enumeration, and SMART support. This can be improved by flashing alternative firmware [[1](https://ralimtek.com/writing/2021/jms578/)]. It's certainly an interesting avenue, but it's not a priority to me at the moment.
 
 **Questions:**
 
@@ -2332,7 +2331,7 @@ The original adapter board has a JMicron [JMS578](https://www.jmicron.com/file/d
 
 Designing a front enclosure for my HSTNS PL-28 server PSU.
 
-{{ image(src="img/devlog/2025-07-19-psu-enclosure.webp", alt="Server PSU enclosure design", position="center") }}
+{{ image(src="img/micro/2025-07-19-psu-enclosure.webp", alt="Server PSU enclosure design", position="center") }}
 
 ---
 
@@ -2353,7 +2352,7 @@ Next up:
 
 I'll do a full writeup once I complete this project.
 
-{{ image(src="img/devlog/2025-07-16-nokia-g22-on-rack.webp", alt="Nokia G22 modded to a dashboard display, installed on a small 10″ server rack", position="center") }}
+{{ image(src="img/micro/2025-07-16-nokia-g22-on-rack.webp", alt="Nokia G22 modded to a dashboard display, installed on a small 10″ server rack", position="center") }}
 
 ---
 
@@ -2363,7 +2362,7 @@ I'll do a full writeup once I complete this project.
 
 I've decided to surface mount this phone to the glass door of my homelab's rack. Working on a design to enclose the whole device (with the mods).
 
-{{ image(src="img/devlog/2025-07-15-nokia-g22-mount.webp", alt="Nokia G22 mount design in progress", position="center") }}
+{{ image(src="img/micro/2025-07-15-nokia-g22-mount.webp", alt="Nokia G22 mount design in progress", position="center") }}
 
 ---
 
@@ -2373,7 +2372,7 @@ I've decided to surface mount this phone to the glass door of my homelab's rack.
 
 I wanted a compact homelab dashboard, but didn't want to implement a custom embedded solution from scratch. I'm modding an old, defective smartphone to operate solely on external power.
 
-{{ image(src="img/devlog/2025-07-13-modding-nokia-g22.webp", alt="Nokia G22 mount design in progress", position="center") }}
+{{ image(src="img/micro/2025-07-13-modding-nokia-g22.webp", alt="Nokia G22 mount design in progress", position="center") }}
 
 ---
 
@@ -2383,7 +2382,7 @@ I wanted a compact homelab dashboard, but didn't want to implement a custom embe
 
 At first glance, the on-board WBR3 module seems electrically compatible with an ESP8266. I'll pursue this avenue, since it would enable the usage of [ESPHome](https://esphome.io/). Looks like people have [done it before with other devices](https://www.youtube.com/watch?v=d_HpkIiWC3Y)!
 
-{{ image(src="img/devlog/2025-07-12-petlibro-pcb.webp", alt="Xiegu G90 HF transceiver in operation", position="center") }}
+{{ image(src="img/micro/2025-07-12-petlibro-pcb.webp", alt="Xiegu G90 HF transceiver in operation", position="center") }}
 
 ### VLC playback issues on Arch Linux
 
@@ -2396,7 +2395,7 @@ Encountered x264 playback issues in VLC after upgrading on Arch Linux. It appear
 
 Printed [this stand](https://www.printables.com/make/2730465) for my Xiegu G90:
 
-{{ image(src="img/devlog/2025-07-12-xiegu-g90-stand.webp", alt="Xiegu G90 HF transceiver in operation", position="center") }}
+{{ image(src="img/micro/2025-07-12-xiegu-g90-stand.webp", alt="Xiegu G90 HF transceiver in operation", position="center") }}
 
 ---
 
@@ -2405,7 +2404,7 @@ Printed [this stand](https://www.printables.com/make/2730465) for my Xiegu G90:
 ### Xiegu G90 Speaker Deflector
 
 Printed a [speaker deflector](https://www.printables.com/model/1064012-xiegu-g90-speaker-deflector) for my Xiegu G90.
-{{ image(src="img/devlog/2025-07-11-xiegu-g90-speaker-redirector.webp", alt="Xiegu G90 speaker deflector", position="center") }}
+{{ image(src="img/micro/2025-07-11-xiegu-g90-speaker-redirector.webp", alt="Xiegu G90 speaker deflector", position="center") }}
 
 ### HF rig planning
 
@@ -2422,7 +2421,7 @@ Planning the at-home power supply for my HF station.
 
 Got my first HF transceiver! I'm learning to operate it at my local radioamateur club, since I don't have an antenna rig at home (yet).
 
-{{ image(src="img/devlog/2025-07-11_xiegu_g90_first_run.webp", alt="Xiegu G90 HF transceiver in operation", position="center") }}
+{{ image(src="img/micro/2025-07-11_xiegu_g90_first_run.webp", alt="Xiegu G90 HF transceiver in operation", position="center") }}
 
 ---
 

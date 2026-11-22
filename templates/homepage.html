@@ -9,21 +9,21 @@
                 </div>
 
                 {{ section.content | safe }}
-            
+
             </section>
         </article>
     </main>
-    
+
     <div class="page-sub-header">
         Recent posts
     </div>
 
     {% block post_list %}
-        {% set posts_section = get_section(path="posts/_index.md") %}
+        {% set posts_section = get_section(path="writing/_index.md") %}
         <main class="post-list">
             <ul>
                 {% for page in posts_section.pages %}
-                    {% if loop.index <= 10 %} 
+                    {% if loop.index <= 10 %}
                         {{ post_macros::list_post(page=page) }}
                     {% endif %}
                 {% endfor -%}
@@ -34,8 +34,8 @@
         <a href="{{ get_url(path='posts') }}">More →</a>
     </div>
 
-    {% endblock post_list %}    
+    {% endblock post_list %}
 
-    
+
 
 {% endblock main_content %}

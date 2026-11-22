@@ -11,12 +11,12 @@
   </article>
 </main>
 
-{% block post_list %} {% set posts_section = get_section(path="posts/_index.md")
+{% block post_list %} {% set posts_section = get_section(path="writing/_index.md")
 %}
 <main class="post-list">
   <ul>
-    {% for page in posts_section.pages %} 
-    {{ post_macros::list_post(page=page) }} 
+    {% for page in posts_section.pages %}
+    {{ post_macros::list_post(page=page) }}
     {% endfor -%}
   </ul>
 </main>

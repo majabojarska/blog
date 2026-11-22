@@ -18,5 +18,4 @@ Amsterdam, October 15, 2026
 
 In this talk, I discuss the rationale for adding native containerization support to Talos Linux, a feature I've designed and developed as my first major contribution to the Talos ecosystem. I walk through the architectural decisions, possible use cases. I present the newly added APIs and user-facing tools, through a hands-on demo.
 
-{{ image(src="img/devlog/2026-10-15-talk-closeup.webp", href="https://www.youtube.com/watch?v=IgZC92uJwuY")}}
-
+{{ image(src="img/micro/2026-10-15-talk-closeup.webp", href="https://www.youtube.com/watch?v=IgZC92uJwuY")}}

@@ -18,7 +18,7 @@ Find my [resume here](https://github.com/majabojarska/Resume/blob/main/Maja_Boja
 - Currently working at [Sidero Labs](https://www.siderolabs.com/), developing [Talos Linux](https://www.siderolabs.com/talos-linux).
 - I'm always open to new projects and ideas – scroll down for contact info.
 - I'm a member of the [Wrocław Hackerspace](https://hswro.org/), a non-profit society of engineering enthusiasts. We promote free (as in freedom) exchange of knowledge and skills, organize meetups, participate in conferences, and bring the wildest of ideas into existence with our own hands and minds.
-- I run a [homelab](@/posts/homelab-notes.md), through which I self-host services and hone my craft.
+- I run a [homelab](@/writing/homelab-notes.md), through which I self-host services and hone my craft.
 - I'm a ham, in the amateur radio sense of the word. My callsign is [SP6CAT](https://www.qrz.com/db/SP6CAT).
 
 ## Philosophy & Ethics

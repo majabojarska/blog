@@ -50,8 +50,8 @@ mathjax = true
 mathjax_dollar_inline_enable = true
 
 menu = [
-    { name = "/devlog", url = "/devlog", weight = 1 },
-    { name = "/posts", url = "/posts", weight = 2 },
+    { name = "/micro", url = "/micro", weight = 1 },
+    { name = "/writing", url = "/writing", weight = 2 },
     { name = "/about", url = "/about", weight = 3 },
     { name = "/talks", url = "/talks", weight = 2 },
     { name = "/cat", url = "/cat", weight = 4 },
