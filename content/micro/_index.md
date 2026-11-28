@@ -8,6 +8,14 @@ insert_anchor_links = "heading"
 comment = true
 +++
 
+---
+
+## 2026-11-28
+
+TIL about [Vocalinux](https://github.com/VocaHQ/vocalinux), the FOSS, 100% offline voice dictation for Linux. It's built around OpenAI's (_sigh_) [Whisper](https://github.com/openai/whisper).
+
+---
+
 ## 2026-11-22
 
 TIL you can perform a TCP healthcheck with just `bash`. Use it only as an in-container check though (unshared network namespace), due to risks of TCP redirection.
