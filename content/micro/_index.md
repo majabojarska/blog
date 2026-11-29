@@ -8,6 +8,11 @@ insert_anchor_links = "heading"
 comment = true
 +++
 
+
+## 2026-11-29
+
+TIL about [Dutchman Convert](https://dutchmancad.xyz/), a tool for migrating (mostly) your CAD projects to [SolidCraft](https://github.com/tangency-labs/solidcraft).
+
 ---
 
 ## 2026-11-28
