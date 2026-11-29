@@ -16,6 +16,18 @@ TIL about [Vocalinux](https://github.com/VocaHQ/vocalinux), the FOSS, 100% offli
 
 ---
 
+## 2026-11-26
+
+TIL about [SolidCraft](https://github.com/tangency-labs/solidcraft), the OSS parametric 3D CAD software. It's a clean-room rewrite imitating [Fusion360](https://www.autodesk.com/products/fusion-360/overview). I've tried it out quickly, and in my opinion it already provides better UI/UX than [FreeCAD](https://github.com/FreeCAD/FreeCAD). The workflow is close to what [OnShape](https://www.onshape.com/en/) offers, which I'm used to and really like. 
+
+Right now, my go-to CAD software is OnShape. It does the job, but for me it has several pain points. Those are web-only operation, a closed toolchain, and in the free tier, public-only projects. Project visibilty control is a valid selling point for paid tiers, but from a privacy perspective it doesn't sit right with me. You also cannot run it locally, and neither you can migrate your projects out of it (vendor lock), unless you want just the exports (STEP, DXF, 3MF, etc.).
+
+To be perfectly transparent, SolidCraft _is_ vibe-coded, towards which I have mixed feelings. However, from a purely functional perspective, it already runs natively on multiple platforms, provides a degree of data processing freedom akin to FreeCAD, and it's on a good trajectory to rival the biggest web CAD platforms on the market. 
+
+I'd like to explore SolidCraft further, I'll use the next time I need to 3D some 3D sketching.
+
+---
+
 ## 2026-11-22
 
 TIL you can perform a TCP healthcheck with just `bash`. Use it only as an in-container check though (unshared network namespace), due to risks of TCP redirection.
