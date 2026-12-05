@@ -8,6 +8,15 @@ insert_anchor_links = "heading"
 comment = true
 +++
 
+## 2026-12-05
+
+Doing infra maintenance in preparation for PQ-readiness:
+
+- TIL about [jtesta/ssh-audit](https://github.com/jtesta/ssh-audit), a tool for SSH server & client security auditing.
+- Check your TLS PQ-readiness at [gotpqc.com](https://www.gotpqc.com/).
+
+---
+
 
 ## 2026-11-29
 
