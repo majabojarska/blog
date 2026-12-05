@@ -16,7 +16,7 @@ Last week brought an endless stream of rumors claiming breakage of common RSA an
 - TIL about [jtesta/ssh-audit](https://github.com/jtesta/ssh-audit), a tool for SSH server & client security auditing (includes PQ KEX readiness)
 - [Traefik - Key Exchange and Post-Quantum Cryptography](https://doc.traefik.io/traefik/security/tls-algorithms/#key-exchange-and-post-quantum-cryptography).
 - Check your TLS PQ-readiness at [gotpqc.com](https://www.gotpqc.com/).
-- Age 1.3.0 (and by proxy, agenix), drop support for encrypting secrets with SSH keys \[[1](https://github.com/ryantm/agenix/issues/466), [2](https://age-encryption.org/pq-warning)\]. 
+- Age 1.5.0+ (and by proxy, agenix), will drop support for encrypting secrets with SSH keys \[[1](https://github.com/ryantm/agenix/issues/466), [2](https://age-encryption.org/pq-warning)\]. 
   > Encrypting to SSH keys was always a hack, because SSH keys are authentication keys, not encryption keys. With RSA and ECC, there was a way to use an authentication key pair to encrypt. With post-quantum algorithms, there is not.
   > 
   > Encrypting to SSH keys is over.
