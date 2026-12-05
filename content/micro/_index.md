@@ -13,9 +13,13 @@ comment = true
 Last week brought an endless stream of rumors claiming breakage of common RSA and ECC algorithms \[[1](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/), [2](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities?ref=hackernoon.com), [3](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography?ref=hackernoon.com)\]. There's yet to be any proof of a fast factorization algorithm, so it might as well be a bunch of FUD. Anyway, I figured there's no harm in better understanding the commonly used cryptographic algorithms, and exploring post-quantum PKI now. Here's some resources I found useful:
 
 - [Hands-on: X25519 Key Exchange](https://x25519.xargs.org/)
-- TIL about [jtesta/ssh-audit](https://github.com/jtesta/ssh-audit), a tool for SSH server & client security auditing.
-- [Traefik - Key Exchange and Post-Quantum Cryptography](https://doc.traefik.io/traefik/security/tls-algorithms/#key-exchange-and-post-quantum-cryptography)
+- TIL about [jtesta/ssh-audit](https://github.com/jtesta/ssh-audit), a tool for SSH server & client security auditing (includes PQ KEX readiness)
+- [Traefik - Key Exchange and Post-Quantum Cryptography](https://doc.traefik.io/traefik/security/tls-algorithms/#key-exchange-and-post-quantum-cryptography).
 - Check your TLS PQ-readiness at [gotpqc.com](https://www.gotpqc.com/).
+- Age 1.3.0 (and by proxy, agenix), drop support for encrypting secrets with SSH keys \[[1](https://github.com/ryantm/agenix/issues/466), [2](https://age-encryption.org/pq-warning)\]. 
+  > Encrypting to SSH keys was always a hack, because SSH keys are authentication keys, not encryption keys. With RSA and ECC, there was a way to use an authentication key pair to encrypt. With post-quantum algorithms, there is not.
+  > 
+  > Encrypting to SSH keys is over.
 
 ---
 
