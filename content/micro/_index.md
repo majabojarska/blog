@@ -8,6 +8,12 @@ insert_anchor_links = "heading"
 comment = true
 +++
 
+## 2026-12-07
+
+TIL Linux interface names can be at most 15 bytes (not to be confused with characters) \[[1](https://github.com/torvalds/linux/blob/master/include/uapi/linux/if.h#L33), [2](https://github.com/torvalds/linux/blob/13781efe819fdb9a5f5b786f7711214566dde6f0/net/core/dev.c#L1385-L1401)\]. I've realized today was the first time I even wondered about the limit.
+
+---
+
 ## 2026-12-05
 
 Last week brought an endless stream of rumors claiming breakage of common RSA and ECC algorithms \[[1](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/), [2](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities?ref=hackernoon.com), [3](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography?ref=hackernoon.com)\]. There's yet to be any proof of a fast factorization algorithm, so it might as well be a bunch of FUD. Anyway, I figured there's no harm in better understanding the commonly used cryptographic algorithms, and exploring post-quantum PKI now. Here's some resources I found useful:
