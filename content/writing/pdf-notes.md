@@ -28,6 +28,12 @@ Requires the `ghostscript` package.
 Specific paremeters can be controlled individually if needed.
 See [Ghostscript docs – Distiller Parameters](https://ghostscript.readthedocs.io/en/gs10.05.1/VectorDevices.html#distiller-parameters) for more details.
 
+## Join documents
+
+```sh
+pdftk a.pdf b.pdf cat output a-and-b.pdf
+```
+
 ## Reverse page order
 
 ```sh
